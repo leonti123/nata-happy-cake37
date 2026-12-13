@@ -21,8 +21,24 @@
 <link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="master.css?v=1">
 <script>document.write('<script src="data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115061007', 'ym');
+ym(115061007, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+// Goals: lead = form sent, contact = click on a phone or messenger link
+window.goal = function(n, p){ try { ym(115061007, 'reachGoal', n, p); } catch (e) {} };
+document.addEventListener("click", function(e){
+  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  var h = a.getAttribute('href'), via =
+    /^tel:/.test(h) ? 'phone' : /wa\.me|whatsapp/.test(h) ? 'whatsapp' : /max\.ru/.test(h) ? 'max' :
+    /t\.me/.test(h) ? 'telegram' : /vk\.me|vk\.(ru|com)\/im/.test(h) ? 'vk-msg' : '';
+  if (via) goal("contact", {via: via});
+});
+</script>
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/115061007" style="position:absolute;left:-9999px" alt=""></noscript>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
 <symbol id="s-lambeth" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -211,7 +227,7 @@
 </footer>
 <dialog id="view" class="view" aria-labelledby="view-t"><button class="close" aria-label="Закрыть">×</button><img id="view-img" alt=""><p id="view-t"></p><div class="view-nav"><button id="prev" aria-label="Предыдущая работа">‹</button><button id="next" aria-label="Следующая работа">›</button></div></dialog>
 <script>window.MASTER_URL = "https://script.google.com/macros/s/AKfycbyrqDPG_1ArF90H2o_z4yvUWKRE4-fVolYQkVspI5DZxJa3qij6FMXV6FB1lidB7Hvp/exec";</script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 <script src="master.js?v=1"></script>
 </body>
 </html>

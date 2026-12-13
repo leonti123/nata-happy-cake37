@@ -206,6 +206,7 @@ form.onsubmit = async e => {
     if (!r.ok || !(await r.json()).ok) throw Error()
     form.querySelectorAll('label,.row2,.attach,.notice,#send,.estimate').forEach(x => x.hidden = true)
     $('#success').hidden = false
+    if (window.goal) goal('lead')
     form.reset(); photos = []; drawThumbs()
   } catch {
     showError(`Заявка не отправилась. Попробуйте ещё раз, позвоните <a href="${telHref(C.tel)}">${esc(C.tel)}</a> или <a href="${esc(C.vkme)}" target="_blank" rel="noopener">напишите в ВК</a>.`)
