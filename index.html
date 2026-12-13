@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Nata Happy Cake · Торты на заказ в Иванове от Наталии Соколовой</title>
-<meta name="theme-color" content="#dcc6f4">
+<meta name="description" content="Торты, бенто и пирожные эскимо на заказ в Иванове. Начинки и цены, портфолио работ, заявка с фото желаемого декора.">
+<meta name="theme-color" content="#3c2a47">
 <link rel="icon" href="img/logo.webp">
-<link rel="preload" href="img/930.webp" as="image">
-<link rel="preload" href="fonts/prata-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts/fonts.css?v=2">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="app.js?v=2" defer></script>
+<link rel="preload" href="fonts/forum-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css?v=3">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="master.css?v=1">
+<script>document.write('<script src="data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -66,105 +68,144 @@
 </defs>
 </svg>
 <div class="demo" id="top">Демонстрационный макет сайта</div>
-<header><div class="wrap bar">
-<a class="brand" href="#top"><img src="img/logo.webp" alt="" width="56" height="56">Nata Happy Cake</a>
-<nav id="menu"><a href="#decor">Работы</a><a href="#taste">Начинки и цены</a><a href="#about">Обо мне</a><a href="#reviews">Отзывы</a><a href="#delivery">Доставка</a></nav>
-<a href="tel:+79106995253" class="tel">+7 910 699-52-53</a>
-<button id="burger" aria-controls="menu" aria-expanded="false">Меню <i></i></button>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#top"><img src="img/logo.webp" alt="" width="48" height="48"><span>Nata Happy Cake</span></a>
+<nav id="menu" aria-label="Разделы"><a href="#assort">Ассортимент</a><a href="#holiday" data-hol>Праздники</a><a href="#works">Портфолио</a><a href="#order">Заявка</a><a href="#about">Обо мне</a><a href="#reviews">Отзывы</a><a href="#delivery">Доставка</a></nav>
+<a href="tel:+79106995253" class="tel" data-c="tel">+7 910 699-52-53</a>
+<button id="burger" aria-controls="menu" aria-expanded="false">Меню</button>
 </div></header>
 <main>
 <section class="hero">
 <div class="stamps" aria-hidden="true">
-<svg class="st st1"><use href="#s-lambeth"/></svg>
-<svg class="st st2"><use href="#s-cupcake"/></svg>
-<svg class="st st3"><use href="#s-eskimo"/></svg>
-<svg class="st st4"><use href="#s-cherry"/></svg>
-<svg class="st st5"><use href="#s-slice"/></svg>
-<svg class="st st6"><use href="#s-bento"/></svg>
+<svg class="st st1"><use href="#s-lambeth"/></svg><svg class="st st2"><use href="#s-cupcake"/></svg><svg class="st st3"><use href="#s-eskimo"/></svg><svg class="st st4"><use href="#s-cherry"/></svg><svg class="st st5"><use href="#s-bento"/></svg>
 </div>
-<div class="wrap intro">
-<div class="lead">
-<p class="who">Наталия Соколова, кондитер в Иванове</p>
-<h1>Торты на заказ в&nbsp;Иванове</h1>
-<p class="sub">Кремовый декор в технике ламбет, детские и праздничные торты, бенто и эскимо. Пеку сама больше шести лет и продумываю каждый торт под ваш праздник.</p>
-<div class="actions"><a href="#taste" class="button" id="start">Рассчитать торт</a><a class="button ghost" href="https://vk.ru/im/convo/-211820123" target="_blank" rel="noopener">Написать в ВК</a></div>
+<div class="wrap hero-in">
+<div class="hero-text">
+<p class="script">Nata Happy Cake</p>
+<h1 data-t="h1">Торты и десерты на заказ в Иванове</h1>
+<p class="sub" data-t="sub">Бисквитные торты с натуральными кремами, бенто и пирожные эскимо. Выберите начинку и размер, а оформление придумаем вместе под ваш праздник.</p>
+<div class="actions"><a href="#assort" class="btn">Смотреть ассортимент</a><a href="#order" class="btn line">Оставить заявку</a></div>
+<ul class="facts">
+<li><b data-t="f1b">6 лет</b><span data-t="f1">пеку торты в Иванове</span></li>
+<li><b>5,0</b><a href="https://vk.ru/reviews-211820123" target="_blank" rel="noopener" data-t="f2">19 отзывов в ВК</a></li>
+<li><b data-t="f3b">от 350 ₽</b><span data-t="f3">доставка по городу</span></li>
+</ul>
 </div>
-<figure class="show">
-<img class="main" src="img/930.webp" width="1350" height="1800" alt="Торт в технике ламбет с жемчугом и розами">
-<img class="face" src="img/nata.webp" width="880" height="880" alt="Наталия Соколова">
-<figcaption>Ламбет с жемчугом и розами</figcaption>
+<figure class="hero-pic">
+<img class="main" src="img/930.webp" data-p="hero" width="1350" height="1800" alt="Торт с кремовым декором ламбет, жемчугом и розами" fetchpriority="high">
+<img class="face" src="img/nata.webp" data-p="face" width="880" height="880" alt="Наталия Соколова">
+<figcaption data-t="cap">Наталия Соколова, кондитер</figcaption>
 </figure>
 </div>
-<div class="wrap facts">
-<p><b>от 2 000 ₽</b>за килограмм торта</p>
-<p><b>5,0</b><a href="https://vk.ru/reviews-211820123" target="_blank" rel="noopener">19 отзывов в ВК</a></p>
-<p><b>от 350 ₽</b>доставка по Иванову</p>
-<p><b>от 1 350 ₽</b>бенто-торт с надписью</p>
-</div>
 </section>
-<section class="wrap section" id="decor">
-<div class="head"><h2>Кремовые узоры</h2><p>Винтажный декор из крема называется ламбет: рюши, гирлянды, жемчуг и банты. Нажмите на торт, чтобы рассмотреть его и взять как образец для заказа.</p></div>
-<div id="works" class="works"></div>
-<div class="other">
-<div class="other-head"><h3>Детские и праздничные</h3><p>Первый годик, торты для подростков по их увлечениям, яркие цифры и фигурки. Расскажите идею, и я предложу оформление.</p></div>
-<div id="works2" class="works2"></div>
-</div>
-</section>
-<section id="taste" class="section">
-<svg class="st st7" aria-hidden="true"><use href="#s-cupcake"/></svg>
+
+<section class="offer" aria-labelledby="offer-h">
 <div class="wrap">
-<div class="head"><h2>Что внутри?</h2><div class="switch" id="types" role="group" aria-label="Вид десерта"></div></div>
-<div class="builder">
-<div><div id="options"></div><a class="link more" href="https://vk.ru/market-211820123" target="_blank" rel="noopener">Все десерты в ВК</a></div>
-<div id="calc">
-<div id="selection" aria-live="polite"></div>
-<div id="portion"></div>
-<div id="example"></div>
-<div class="sum"><div id="price" aria-live="polite"></div><button class="button" id="order">Оставить заявку</button></div>
-</div>
-</div>
-</div></section>
-<section id="about" class="wrap section">
-<div class="portrait"><img class="p1" src="img/nata.webp" width="880" height="880" alt="Наталия Соколова на кухне"><img class="p2" src="img/w-cut.webp" width="1050" height="1400" alt="Разрез торта Кокос с малиной"></div>
-<div class="about-text"><h2>Я Наталия Соколова</h2>
-<p>Уже больше шести лет пеку в Иванове. Особенно люблю придумывать оформление для первых дней рождения. Родители так трепетно выбирают детали, что хочется учесть каждую мелочь.</p>
-<p>А иногда вы подсказываете мне новые вкусы. Так появился «Кокос с малиной». К кокосовым коржам и крему на маскарпоне я добавила малиновое конфи и хрустящий слой с миндалём.</p>
-<a class="link" href="https://vk.ru/im/convo/-211820123" target="_blank" rel="noopener">Написать мне в ВК</a>
-<svg class="st st8" aria-hidden="true"><use href="#s-lambeth"/></svg>
+<h2 id="offer-h" data-t="offer">Что я предлагаю</h2>
+<div class="offer-grid" id="offer"></div>
 </div>
 </section>
-<section id="reviews" class="section"><div class="wrap">
-<div class="head"><h2>После праздника</h2><a class="link" target="_blank" rel="noopener" href="https://vk.ru/reviews-211820123">5,0 по 19 отзывам в ВК</a></div>
-<div class="quotes">
-<blockquote class="big">Торт превзошёл все наши ожидания, понравился даже тем, кто не любит сладкое. Получили вкусовое удовольствие на 100%.<cite>Наталья</cite></blockquote>
-<blockquote>Заказывали два тортика на два дня свадьбы. Оба очень всем понравились. Как по внешнему виду, так и по вкусу было все идеально.<cite>Мария</cite></blockquote>
-<blockquote>Заказала тортик на годик дочке. Торт получился очень вкусный и красивый, всем очень понравился. Спасибо большое за такую красоту<cite>Анастасия</cite></blockquote>
-</div></div></section>
-<section class="wrap section" id="delivery"><div><h2>Заказ и доставка</h2><p>Иваново, ул. Зелёная, 41</p><a class="tel" href="tel:+79106995253">+7 910 699-52-53</a><p><a class="link" href="https://vk.ru/im/convo/-211820123" target="_blank" rel="noopener">Написать в ВК</a></p></div>
-<div class="faq">
-<details open><summary>Как договориться о заказе?</summary><p>Выберите десерт и укажите дату праздника. Подтвержу, свободна ли дата, обсудим оформление и итоговую стоимость. После согласования заказа потребуется предоплата от 50%.</p></details>
-<details><summary>Сколько стоит оформление?</summary><p>Для торта весом 1,5 кг узор в технике ламбет стоит от 600 ₽. Стоимость зависит от веса, сложности рисунка, цветов и бантиков. Можно предложить свой вариант.</p></details>
-<details><summary>Куда можно доставить?</summary><p>По Иванову от 350 ₽, в отдалённые районы и пригород от 500 ₽. Возможность доставки зависит от загрузки в выбранный день. Укажите район в комментарии.</p></details>
-</div></section>
-</main>
-<footer>
-<svg class="st st9" aria-hidden="true"><use href="#s-eskimo"/></svg>
-<svg class="st st10" aria-hidden="true"><use href="#s-cherry"/></svg>
-<div class="wrap"><span>Nata Happy Cake</span><a href="#top">Наверх</a></div></footer>
-<dialog id="view" aria-labelledby="worktitle"><button aria-label="Закрыть" class="close">×</button><img id="large" alt=""><div><h3 id="worktitle"></h3><p id="caption"></p><button class="button" id="choose">Выбрать этот декор</button></div></dialog>
-<dialog id="request" aria-labelledby="formtitle"><button aria-label="Закрыть" class="close">×</button>
-<h3 id="formtitle">Заявка на десерт</h3>
-<form id="lead">
-<p id="summary"></p>
-<label>Ваше имя<input autocomplete="name" name="name" placeholder="Как к вам обращаться" required maxlength="50" pattern=".*[а-яА-ЯёЁa-zA-Z].*" title="Введите имя буквами"></label>
-<label>Телефон<input type="tel" name="phone" autocomplete="tel" required placeholder="+7 900 000-00-00" maxlength="24"></label>
+
+<div id="assort"></div>
+
+<section class="holiday" id="holiday" aria-labelledby="hol-h" hidden>
+<div class="wrap">
+<div class="sec-head"><h2 id="hol-h"></h2><p id="hol-d"></p></div>
+<div class="hol-grid" id="hols"></div>
+</div>
+</section>
+
+<section class="works" id="works" aria-labelledby="works-h">
+<div class="wrap">
+<div class="sec-head"><h2 id="works-h" data-t="works">Портфолио</h2><p data-t="works-d">Каждый торт делаю по вашей идее, а не по готовому шаблону. Здесь мои работы, чтобы вы увидели уровень и стиль. Понравилась деталь? Пришлите фото с заявкой.</p></div>
+<div class="chips" id="tags" role="group" aria-label="Показать работы"></div>
+<div class="gallery" id="gallery"></div>
+</div>
+</section>
+
+<section class="order" id="order" aria-labelledby="order-h">
+<div class="wrap order-in">
+<div class="order-text">
+<h2 id="order-h" data-t="order">Заявка на торт</h2>
+<p data-t="order-d">Расскажите, что хотите, и приложите фото понравившегося декора. Я отвечу, свободна ли дата, и назову итоговую стоимость.</p>
+<ol class="steps">
+<li data-t="st1">Вы оставляете заявку или пишете в ВК</li>
+<li data-t="st2">Обсуждаем начинку, вес и оформление</li>
+<li data-t="st3">Вносите предоплату от 50%</li>
+<li data-t="st4">Забираете торт или ждёте доставку</li>
+</ol>
+</div>
+<form id="lead" class="lead" novalidate>
+<div class="row2">
+<label>Что заказать<select name="cat" id="f-cat"></select></label>
+<label>Начинка<select name="fill" id="f-fill"></select></label>
+</div>
+<div class="row2">
+<label id="f-amount-l"><span id="f-amount-t">Вес</span><select name="amount" id="f-amount"></select></label>
 <label>Дата праздника<input name="date" type="date" required></label>
-<label>Комментарий<textarea name="comment" rows="2" maxlength="350" placeholder="Надпись, пожелания по декору, район доставки"></textarea></label>
+</div>
+<p class="estimate" id="estimate" aria-live="polite"></p>
+<div class="row2">
+<label>Ваше имя<input autocomplete="name" name="name" placeholder="Как к вам обращаться" required maxlength="50"></label>
+<label>Телефон<input type="tel" name="phone" autocomplete="tel" required placeholder="+7 900 000-00-00" maxlength="24"></label>
+</div>
+<label>Идея и пожелания<textarea name="comment" rows="3" maxlength="500" placeholder="Повод, надпись, цвета, количество гостей, район доставки"></textarea></label>
+<div class="attach">
+<label class="file-btn"><input type="file" id="f-photos" accept="image/*" multiple>Прикрепить фото декора</label>
+<span class="file-note">до 3 фото, необязательно</span>
+<div class="thumbs" id="thumbs"></div>
+</div>
 <input hidden tabindex="-1" autocomplete="off" name="website">
 <p class="notice">Это демо. Заявка придёт только разработчику сайта. Для теста используйте вымышленные данные.</p>
-<div id="error" role="alert" hidden>Не удалось подтвердить отправку. Попробуйте ещё раз или позвоните <a href="tel:+79106995253">+7 910 699-52-53</a>.</div>
-<button class="button">Отправить заявку</button>
+<p id="error" class="error" role="alert" hidden></p>
+<button class="btn" type="submit" id="send">Отправить заявку</button>
+<div id="success" class="success" role="status" hidden><h3>Спасибо, заявка принята!</h3><p>Я напишу или позвоню, чтобы обсудить детали.</p></div>
 </form>
-<p id="success" role="status" hidden>Спасибо, заявка принята!</p>
-</dialog>
-</body></html>
+</div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+<div class="wrap about-in">
+<div class="about-pics"><img class="a1" src="img/nata.webp" data-p="about1" width="880" height="880" alt="Наталия Соколова" loading="lazy"><img class="a2" src="img/w-cut.webp" data-p="about2" width="1050" height="1400" alt="Разрез торта Кокос с малиной" loading="lazy"></div>
+<div class="about-text">
+<h2 id="about-h" data-t="about">Я Наталия Соколова</h2>
+<p data-t="about1">Больше шести лет пеку торты в Иванове. Особенно люблю первые дни рождения: родители так трепетно выбирают детали, что хочется учесть каждую мелочь.</p>
+<p data-t="about2">Работаю только с натуральными продуктами: творожный сыр, маскарпоне, сливки, масло 82% и настоящий шоколад. Новые вкусы часто подсказываете вы. Так появился «Кокос с малиной», о котором меня просили много раз.</p>
+<a class="link" href="https://vk.me/nata_happy_cake37" data-c="vkme" target="_blank" rel="noopener">Написать мне в ВК</a>
+</div>
+</div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+<div class="wrap">
+<div class="sec-head"><h2 id="rev-h" data-t="reviews">Отзывы</h2>
+<p class="rev-links"><a href="https://vk.ru/reviews-211820123" target="_blank" rel="noopener" data-t="rev-vk">5,0 по 19 отзывам в ВК</a><a id="avito" target="_blank" rel="noopener" hidden data-t="rev-avito">200 отзывов на Авито</a></p></div>
+<div class="quotes" id="quotes"></div>
+</div>
+</section>
+
+<section class="delivery" id="delivery" aria-labelledby="del-h">
+<div class="wrap del-in">
+<div>
+<h2 id="del-h" data-t="delivery">Доставка и оплата</h2>
+<p data-t="del1">По Иванову от 350 ₽, в отдалённые районы и пригород от 500 ₽, если позволяет загрузка в этот день.</p>
+<p data-t="del2">Самовывоз: <span data-c="addr">Иваново, ул. Зелёная, 41</span>. Предоплата от 50% после согласования заказа.</p>
+<p class="contacts"><a href="tel:+79106995253" class="tel big" data-c="tel">+7 910 699-52-53</a><a href="https://vk.me/nata_happy_cake37" data-c="vkme" class="btn" target="_blank" rel="noopener">Написать в ВК</a></p>
+</div>
+<div class="faq" id="faq"><h3 data-t="faq">Частые вопросы</h3></div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot-in">
+<a class="brand" href="#top"><img src="img/logo.webp" alt="" width="48" height="48" loading="lazy"><span>Nata Happy Cake</span></a>
+<p><span data-c="addr">Иваново, ул. Зелёная, 41</span><br><a href="tel:+79106995253" data-c="tel">+7 910 699-52-53</a></p>
+<p><a href="https://vk.ru/nata_happy_cake37" data-c="vk" target="_blank" rel="noopener">Группа ВКонтакте</a><br><button type="button" class="master-open" id="master-open">Вход для мастера</button></p>
+</div>
+</footer>
+<dialog id="view" class="view" aria-labelledby="view-t"><button class="close" aria-label="Закрыть">×</button><img id="view-img" alt=""><p id="view-t"></p><div class="view-nav"><button id="prev" aria-label="Предыдущая работа">‹</button><button id="next" aria-label="Следующая работа">›</button></div></dialog>
+<script>window.MASTER_URL = "";</script>
+<script src="app.js?v=3"></script>
+<script src="master.js?v=1"></script>
+</body>
+</html>
