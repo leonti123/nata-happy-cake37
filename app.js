@@ -180,7 +180,7 @@ async function uploadPhotos() {
   return links.length ? links.join(' ') : 'фото не загрузились, попросите прислать в ВК'
 }
 
-const LEAD_URL = 'https://script.google.com/macros/s/AKfycby3_mdaCfx-Kv0MWD1RiwXnmTO47GtAS9zrH0WZsPcyeEGYHIRrXQjAU_EtMCfIypOW/exec'
+const LEAD_URL = 'https://script.google.com/macros/s/AKfycbwpfuWjBkgENiNPzcrkRsj-wz1qW35KTB-he9II03xDxqxEFXqqc75zY6e6Hwz-Iy1Tvw/exec'
 const clean = s => String(s || '').trim().replace(/\s*\n\s*/g, '; ').replace(/\s+/g, ' ')
 const phone = form.elements.phone, date = form.elements.date
 date.min = new Date().toLocaleDateString('sv-SE', {timeZone: 'Europe/Moscow'})
@@ -201,7 +201,7 @@ form.onsubmit = async e => {
     send.textContent = 'Отправляю…'
     const c = catOf(), sum = estimate()
     const what = [c ? c.t : 'Другое', fFill.value && c ? 'начинка ' + fFill.value : '', c ? fAmount.selectedOptions[0]?.textContent : '', sum ? 'ориентир ' + money(sum) : '', 'дата ' + date.value.split('-').reverse().join('.'), pics ? 'фото: ' + pics : ''].filter(Boolean).join(', ')
-    const data = {site: location.hostname, name: clean(form.elements.name.value), phone: clean(phone.value), details: 'Макет nata-happy-cake37, ' + what, comment: clean(form.elements.comment.value), website: ''}
+    const data = {site: location.hostname, name: clean(form.elements.name.value), phone: '+7' + number.replace(/\D/g, '').slice(-10), details: what, comment: clean(form.elements.comment.value), website: ''}
     const r = await fetch(LEAD_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(data), signal: AbortSignal.timeout(25000)})
     if (!r.ok || !(await r.json()).ok) throw Error()
     form.querySelectorAll('label,.row2,.attach,.notice,#send,.estimate').forEach(x => x.hidden = true)
